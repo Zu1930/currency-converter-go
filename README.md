@@ -1,1 +1,1 @@
-### Converter currency
+### Currency converter
